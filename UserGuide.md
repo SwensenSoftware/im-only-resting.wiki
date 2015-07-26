@@ -4,7 +4,7 @@ I'm Only Resting (IOR) is a feature-rich WinForms-based HTTP client that is well
 
 # Installation #
 
-Extract the featured release zip file from the [Downloads](https://code.google.com/p/im-only-resting/wiki/Downloads?tm=2) page to any location and run im-only-resting.exe (tip: if you have a previous version installed, extract to the same location to keep your settings). Requires .NET 4.0 or above (Windows only).
+Extract the featured release zip file from the [Downloads](Downloads) page to any location and run im-only-resting.exe (tip: if you have a previous version installed, extract to the same location to keep your settings). Requires .NET 4.0 or above (Windows only).
 
 # User Interface #
 
