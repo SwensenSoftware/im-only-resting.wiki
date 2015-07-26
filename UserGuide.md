@@ -116,4 +116,4 @@ Currently, IOR does not support responding to 401 authorization challenges. Howe
 
 The first method is to simply hand craft the Authorization header. The down side of this method is that it requires performing the base64 encoding outside of the editor.
 
-The second method is to enter the username and password info in the URL, e.g. http://username:password@example.com. IOR will perform the required base64 encoding and insert the Authorization header when it sees URLs formatted like this. While many HTTP clients such as web browsers support this URL syntax, the downside (and upside) is that the username and password are easily seen in plain text in the request URL.
+The second method is to enter the username and password info in the URL, e.g. `http://username:password@example.com`. IOR will perform the required base64 encoding and insert the Authorization header when it sees URLs formatted like this. While many HTTP clients such as web browsers support this URL syntax, the downside (and upside) is that the username and password are easily seen in plain text in the request URL.
