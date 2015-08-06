@@ -2,15 +2,13 @@
 
 IOR targets .NET 4.0 and is built as a 32bit exe. 
 
-Development is done using Visual Studio 2010.
+Development maybe be done using Visual Studio 2010, 2013, or 2015 (VS 2010 is less likely to have any issues, since most development has been done with that version, but we are transitioning to using VS 2015 moving forward).
 
 If you have strange startup errors trying to run the application through Visual Studio, ensure that the Ior project is set as the startup project (right-click "Set as StartUp project").
 
 # XML Transforms #
 
-IOR uses SlowCheetah for environment specific XML transformations, specifically for NLog configuration. You must
- * Install the SlowCheetah VSIX package (directly from the web site provided download): https://visualstudiogallery.msdn.microsoft.com/69023d00-a4f9-4a34-a6cd-7e854ba318b5
- * Ensure Microsoft.Web.Publishing.Tasks.dll is installed: http://stackoverflow.com/questions/14398092/which-installer-installs-microsoft-web-publishing-tasks-dll
+IOR uses SlowCheetah for environment specific XML transformations, specifically for NLog configuration. Though not required, you may install the [SlowCheetah VSIX package](https://visualstudiogallery.msdn.microsoft.com/69023d00-a4f9-4a34-a6cd-7e854ba318b5) (directly from the web site provided download) for tight Visual Studio integration (the actual transform targets are provided by a NuGet package). 
 
 # ScintillaNET #
 
