@@ -1,3 +1,9 @@
+# Environment #
+
+IOR targets .NET 4.0 and is built as a 32bit exe. 
+
+Development is done using Visual Studio 2010.
+
 # XML Transforms #
 
 IOR uses SlowCheetah for environment specific XML transformations, specifically for NLog configuration. You must
