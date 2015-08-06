@@ -1,3 +1,9 @@
+# XML Transforms #
+
+IOR uses SlowCheetah for environment specific XML transformations, specifically for NLog configuration. You must
+ * Install the SlowCheetah VSIX package (directly from the web site provided download): https://visualstudiogallery.msdn.microsoft.com/69023d00-a4f9-4a34-a6cd-7e854ba318b5
+ * Ensure Microsoft.Web.Publishing.Tasks.dll is installed: http://stackoverflow.com/questions/14398092/which-installer-installs-microsoft-web-publishing-tasks-dll
+
 # ScintillaNET #
 
 ScintillaNET is a managed wrapper / WinForms control around the native Scintilla text editing control used by Notepad++. It gives us rich text editing, syntax highlighting, etc.
