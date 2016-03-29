@@ -28,6 +28,6 @@ CI zip artifacts are available: https://ci.appveyor.com/project/stephen-swensen/
 
 We use [Semantic Versioning](http://semver.org/) for public releases (i.e. major.minor.patch like 2.3.4)
 
-Continuous integration builds use <v next>-ci.<build number> scheme (like 2.3.4-ci.25).
+Continuous integration builds use {v next}-ci.{build number} scheme (like 2.3.4-ci.25).
 
 Assemblies use the revision number to track pre-release milestones. An odd revision number (like 2.3.4.1) indicates pre-release, while an even number is used for eventual public release (like 2.3.4.2). 
